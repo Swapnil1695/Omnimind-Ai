@@ -1,0 +1,230 @@
+.error-detection {
+  padding: 20px;
+}
+
+.error-detection .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.error-detection .controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.error-detection .toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.error-detection .stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.error-detection .stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.error-detection .stat-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.error-detection .stat-value.critical {
+  color: #ef4444;
+}
+
+.error-detection .errors-list {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.error-detection .errors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.error-detection .error-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid #e5e7eb;
+}
+
+.error-detection .error-card.critical {
+  border-left-color: #ef4444;
+}
+
+.error-detection .error-card.high {
+  border-left-color: #f97316;
+}
+
+.error-detection .error-card.medium {
+  border-left-color: #eab308;
+}
+
+.error-detection .error-card.low {
+  border-left-color: #3b82f6;
+}
+
+.error-detection .error-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.error-detection .severity-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.error-detection .timestamp {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.error-detection .error-content h4 {
+  margin: 0 0 8px 0;
+  font-size: 1.125rem;
+}
+
+.error-detection .error-content p {
+  color: #4b5563;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.error-detection .project-info {
+  background: #f9fafb;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.error-detection .error-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.error-detection .no-errors {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+}
+
+.error-detection .fix-modal {
+  max-width: 800px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.error-detection .error-description {
+  color: #4b5563;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.error-detection .fixes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.error-detection .fix-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.error-detection .fix-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.error-detection .confidence {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.error-detection .confidence.high {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.error-detection .confidence.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.error-detection .fix-description {
+  color: #374151;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.error-detection .fix-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.error-detection .fix-details .detail {
+  font-size: 0.875rem;
+}
+
+.error-detection .fix-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.error-detection .modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .error-detection .header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+  
+  .error-detection .controls {
+    flex-wrap: wrap;
+  }
+  
+  .error-detection .errors-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .error-detection .fix-details {
+    grid-template-columns: 1fr;
+  }
+}
